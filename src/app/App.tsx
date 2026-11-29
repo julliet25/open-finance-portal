@@ -57,6 +57,14 @@ const serviciosdelPortal = [
     icono: "🔒",
     estadoServicio: "Activo",
   },
+    {
+    id: 5,
+    titulo: "Ahorro Programado",
+    descripcion: "Define metas y ahorra de forma automatica",
+    icono: "🎯",
+    estadoServicio: "Activo",
+  },
+  
 ];
 
 /**
