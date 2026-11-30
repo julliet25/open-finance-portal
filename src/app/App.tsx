@@ -62,8 +62,9 @@ const serviciosdelPortal = [
     titulo: "Ahorro Programado",
     descripcion: "Define metas y ahorra de forma automatica",
     icono: "🎯",
-    estadoServicio: "Activo",
-  },
+    estadoServicio: "Mantenimiento",
+  
+  }
   
 ];
 
@@ -129,7 +130,9 @@ function TarjetaServicio({
       <h3 className="titulo-tarjeta">{titulo}</h3>
       <p className="descripcion-tarjeta">{descripcion}</p>
       <div className="contenedor-estado-tarjeta">
-        <span className="etiqueta-estado">✓ {estadoServicio}</span>
+        <span className={"etiqueta-estado estado-" + estadoServicio.toLowerCase()}>
+  ✓ {estadoServicio}
+</span>
       </div>
     </div>
   );

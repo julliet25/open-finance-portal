@@ -557,3 +557,13 @@ a:hover {
   color: var(--color-texto-claro);
   margin-top: 0.75rem;
 }
+
+.etiqueta-estado.estado-activo {
+  color: var(--color-primario);
+}
+
+.etiqueta-estado.estado-mantenimiento {
+  color: #ffb020;
+  background: rgba(255, 176, 32, 0.12);
+  border-color: rgba(255, 176, 32, 0.4);
+}
