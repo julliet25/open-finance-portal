@@ -1,3 +1,7 @@
+import ThemeToggle from "./ThemeToggle";
+import BackToTop from "./BackToTop";
+
+
 import { useState } from "react";
 import { Menu, X, TrendingUp, DollarSign, Users, Activity } from "lucide-react";
 import "./App.css";
@@ -289,6 +293,8 @@ export default function App() {
 
   return (
     <div className="aplicacion">
+      <ThemeToggle />
+<BackToTop />
       {/* ========================================
           SECCION 1: CABECERA CON NAVEGACION
           ======================================== */}
@@ -427,5 +433,4 @@ export default function App() {
     </div>
   );
 }
-import ThemeToggle from "./ThemeToggle";
-<ThemeToggle />
+
