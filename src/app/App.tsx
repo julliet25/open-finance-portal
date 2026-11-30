@@ -427,3 +427,5 @@ export default function App() {
     </div>
   );
 }
+import ThemeToggle from "./ThemeToggle";
+<ThemeToggle />
