@@ -567,3 +567,20 @@ a:hover {
   background: rgba(255, 176, 32, 0.12);
   border-color: rgba(255, 176, 32, 0.4);
 }
+
+.boton-tema {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 1000;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+[data-tema="claro"] body,
+[data-tema="claro"] #root {
+  background: #ffffff !important;
+  color: #111111 !important;
+}
