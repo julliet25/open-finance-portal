@@ -199,6 +199,9 @@ function CabeceraNavegacion({
           <a href="#estadisticas" className="enlace-navegacion">
             Estadisticas
           </a>
+          <a href="#preguntas" className="enlace-navegacion">
+  Preguntas
+</a>
           <a href="#contacto" className="enlace-navegacion">
             Contacto
           </a>
@@ -239,6 +242,13 @@ function CabeceraNavegacion({
           >
             Estadisticas
           </a>
+          <a
+  href="#preguntas"
+  className="enlace-movil"
+  onClick={() => alternarMenu(false)}
+>
+  Preguntas
+</a>
           <a
             href="#contacto"
             className="enlace-movil"
@@ -351,6 +361,26 @@ export default function App() {
           </div>
         </div>
       </section>
+      
+      <section id="preguntas" className="seccion-preguntas">
+  <div className="contenedor">
+    <h2 className="titulo-seccion">Preguntas Frecuentes</h2>
+    <div className="lista-preguntas">
+      <details className="pregunta">
+        <summary>¿Necesito una cuenta para usar el portal?</summary>
+        <p>Si, puedes crearla gratis con tu correo electronico.</p>
+      </details>
+      <details className="pregunta">
+        <summary>¿Mis datos estan protegidos?</summary>
+        <p>Si, la informacion viaja encriptada y no se comparte con terceros.</p>
+      </details>
+      <details className="pregunta">
+        <summary>¿Como contacto al equipo de soporte?</summary>
+        <p>Escribenos desde la seccion de contacto al final de la pagina.</p>
+      </details>
+    </div>
+  </div>
+</section>
 
       {/* ========================================
           SECCION 5: PIE DE PAGINA

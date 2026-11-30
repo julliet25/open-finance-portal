@@ -528,3 +528,32 @@ a:hover {
     margin-bottom: var(--espaciado-sm);
   }
 }
+
+
+.seccion-preguntas {
+  padding: 4rem 0;
+}
+
+.lista-preguntas {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.pregunta {
+  background: var(--color-fondo-tarjeta);
+  border: 1px solid var(--color-borde);
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.pregunta summary {
+  cursor: pointer;
+  color: var(--color-primario);
+  font-weight: 600;
+}
+
+.pregunta p {
+  color: var(--color-texto-claro);
+  margin-top: 0.75rem;
+}
